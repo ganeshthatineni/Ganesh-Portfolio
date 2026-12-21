@@ -26,7 +26,7 @@ function lookup(q,now=new Date()){
  if(has(/internship|internships|intern\b/))return out('Internships: Kootami (May–June 2026), ExcelR Power BI with AI (February–April 2026), ExcelR cybersecurity (six weeks in 2024), and Prodigy InfoTech web development (May–June 2024).','#experience');
  if(has(/email|mail id/))return out('Email Ganesh at thatineniganesh@gmail.com.','mailto:thatineniganesh@gmail.com');
  if(has(/linkedin/))return out('Here is Ganesh’s LinkedIn profile.','https://www.linkedin.com/in/ganeshthatineni/');
- if(has(/github/))return out('Here is Ganesh’s GitHub profile.','https://github.com/gana034');
+ if(has(/github/))return out('Here is Ganesh’s GitHub profile.','https://github.com/ganeshthatineni');
  if(has(/contact|hire|reach|connect/))return out('You can reach Ganesh through email or LinkedIn in the contact section.','#contact');
  if(has(/where|location|hyderabad/) && has(/work|live|based|location|hyderabad/))return out('Ganesh’s published work location is Hyderabad, Telangana, India.','#contact');
  if(has(/project|portfolio/))return out('Selected work: Kootami product quality testing, multiple lung disease detection using chest X-rays, and this responsive professional portfolio with G-One.','#projects');
